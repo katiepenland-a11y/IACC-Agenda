@@ -1,0 +1,25 @@
+{
+ "taken": "2026-12-07_1600-ET",
+ "site": "https://conference-agenda.lanlan.site/embed",
+ "lanlan_site_id": "df74876f-a0c7-420c-a245-174ec9cde521",
+ "lanlan_deployment_id_to_restore": "3b519880-f323-43d3-a008-54b02fc3ba09",
+ "note": "embed.html is the published page; _partials/ were cut out of it and are what the site stores.",
+ "files": {
+  "embed.html": "0a05f2ccf26882ea782d704e1145fea845e668f5a60ee029f22a2e3a4022ddf5",
+  "data/speaker-bios-1.json": "5db1fc322af2ed230d175cebdacfb24c3e0e048f46d1384068cd2fa984e241cc",
+  "data/speaker-bios-2.json": "4cdf2919bdb67a62bed496aa2b81b03e3010a0d378c27b8ad1ed5d4203923a51",
+  "data/speaker-bios-3.json": "10b66cc1b239af41bd31e637d74a16d42acefa7a43951862b19978ef824a4b2f",
+  "data/speaker-bios-4.json": "81a4e904ff235a4267c3031b4bec6265af7b115e510ff72c612ae26701e79a3c",
+  "_partials/agenda-day-1.html": "8a51b8bdc469c02dd985aac38c59829592fe8dbe0f7ef80832dbfcd563df0120",
+  "_partials/agenda-day-2.html": "29b22b963c65b08b22ff15ba8249b1ae98e3ef0306947c6156ca1594d86b7e6b",
+  "_partials/agenda-day-3.html": "7e219a08a9ce5b4eb8bb4b430607c5d7a34fe6eb5fab48fe43de82c7e593f2f1",
+  "_partials/agenda-day-4.html": "423948c4760bcc904e27783c102f28f84537edf9018190341d5859d64f3f1e3b",
+  "_partials/agenda-filters.html": "779944dcb9c6d723969a1ad80b6cc1bf4848b59c230ea93c23d525c021427d82",
+  "js/agenda.js": "c07c74314a866c1da3dafcdbabdd6a60bfd7c6c23ec4355c17aa7431ec3b2546",
+  "js/platform-skin.js": "3cde6c310bd4322a8e0142b2f3162b3fa474b6d679ee1698dd08e625bda52b58",
+  "js/speaker-bios.js": "371fa52d0056d274445fd74ff6ed0116bb691ff0e3d0dbf27ad10d352f29dae3",
+  "js/speakers-data.js": "4e2f3cd23cae0d04ab4edafb89e3458bb06128b55ff860f0227d94385810c651",
+  "js/speakers-photos.js": "d8c412b564943f35e4ee0108d4a65ac22f9dfb56006c763ca17b9bb11ce058fb",
+  "js/speakers-view.js": "28d379384fb291b648d1a6ada65f847c18aa5c5b0acebb8957286767d265f382"
+ }
+}
