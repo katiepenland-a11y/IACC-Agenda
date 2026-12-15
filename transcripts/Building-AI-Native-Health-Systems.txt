@@ -6,7 +6,7 @@ Speakers (from the event listing):
 - Amarynth Sichel, Clinton Health Access Initiative (moderator)
 - Dr. Thierry Sebakunzi, Technical Advisor, Digital Health and Climate and Health, Ministry of Health, Rwanda
 - Dr. Yekoyesew Worku Belete, Senior Policy Advisor, National Health Intelligence Center (NHIC), Ministry of Health, Rwanda
-- National Health Authority (NHA), India: listed as Dr. Piyush Singla; introduced on stage as Mr. Nikil Dungari, Director of IT, NHA (spelling unverified)
+- National Health Authority (NHA), India: Nikhil Dhongari, Director of IT, NHA (listed on the agenda as Dr. Piyush Singla; introduced on stage as Mr. Nikhil Dhongari)
 
 Transcript is machine-generated and lightly corrected for names and technical terms. Speakers are not labelled line by line.
 Timestamps are [hours:minutes:seconds] from the start of the recording.
@@ -15,7 +15,7 @@ Timestamps are [hours:minutes:seconds] from the start of the recording.
 
 [00:01:09] Is there a clicker? Or it's just use, just use the laptop. And just use a long time. Okay, great.
 
-[00:01:25] Good morning. Thank you for joining us for the session this morning. My name is Ben Brockman. I'm the head of AI at the Clinton Health Access Initiative. And I'm very excited to be one of the kickoff sessions for this year's Global Digital Health Forum, talking about where we think AI is going for health care and governments in low-middle-income countries. I'm very excited to be joined today by a number of colleagues from the governments of Rwanda in India, including Dr. Thierry Sebakunzi and Dr. Yekoyesew Worku Belete from the National Health Intelligence Center in Rwanda, as well as Mr. Nikil Dungari, who's the director of IT at the NHA in India.
+[00:01:25] Good morning. Thank you for joining us for the session this morning. My name is Ben Brockman. I'm the head of AI at the Clinton Health Access Initiative. And I'm very excited to be one of the kickoff sessions for this year's Global Digital Health Forum, talking about where we think AI is going for health care and governments in low-middle-income countries. I'm very excited to be joined today by a number of colleagues from the governments of Rwanda in India, including Dr. Thierry Sebakunzi and Dr. Yekoyesew Worku Belete from the National Health Intelligence Center in Rwanda, as well as Mr. Nikhil Dhongari, who's the director of IT at the NHA in India.
 
 [00:02:20] Before we jump into the content today, I want to just share a few words about the Clinton Health Access Initiative. For the last 20 years or so, CHAI has supported dozens of ministries of health, helping to improve the delivery of health care across Asia, Africa, and Latin America. Much of that work is focused on building bridges between the private sector and the public sector, starting with the introduction of antiretroviral therapies in the early 2000s at the height of the HIV-AIDS epidemic. And by bringing the public sector and private sector together, we've built sustainable solutions, deploying innovations across health systems around the world. And having done 150-plus deals in the space across vaccines, antiretrovirals, and now starting to do it in AI, we're really excited about the potential of technology to improve health outcomes for patients who need them most around the world.
 
